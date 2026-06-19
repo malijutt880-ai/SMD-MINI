@@ -1,6 +1,6 @@
-# 🚀 SMD-MINI
+# 🚀 Admin ALi JuTT 
 ### A Powerful WhatsApp Bot  
-> Created with ❤️ by **Team-Bandaheali**
+> Created with ❤️ by **Team-Jutt**
 
 <p align="center">
 
@@ -20,13 +20,13 @@
 
 ---
 
-# ✨ About SMD-MINI
-**SMD-MINI** is a fast, lightweight and powerful **WhatsApp Bot** built using **Baileys**.  
+# ✨ About Admin ALi JuTT 
+**Admin ALi JuTT** is a fast, lightweight and powerful **WhatsApp Bot** built using **Baileys**.  
 It includes a plugin system, automation features, and a scalable bot architecture designed for speed and stability.
 
 ---
 
-# 👑 Team Bandaheali
+# 👑 Team JuTT 
 
 <p align="center">
 
@@ -50,7 +50,7 @@ It includes a plugin system, automation features, and a scalable bot architectur
 
 <p align="center">
 
-<a href="https://whatsapp.com/channel/0029VaDaBJGJUM2jS0z59S3s">
+<a href="https://whatsapp.com/channel/0029Vb7tHtE5PO1AKSh9ry04"
 <img src="https://img.shields.io/badge/JOIN-WHATSAPP%20CHANNEL-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
 </a>
 
@@ -76,7 +76,7 @@ It includes a plugin system, automation features, and a scalable bot architectur
 
 <p align="center">
   <!-- Deploy to Koyeb Button -->
-  <a href="https://app.koyeb.com/deploy?name=smd-mini&type=git&repository=iTx-Sarkar%2FSMD-MINI&branch=main&builder=dockerfile&instance_type=free&regions=was&instances_min=0&autoscaling_sleep_idle_delay=3900&env%5BBOT_NAME%5D=SMD-MiNi&env%5BNEWSLETTER_JID%5D=&env%5BPREFIX%5D=.&env%5BDATABASE_URL%5D=Enter Database Url&env%5BMENU_IMG%5D=https%3A%2F%2Fbandaheali-cdn.koyeb.app%2Fbandaheali%2Fteam.jpg&env%5BOWNER_NUMBER%5D=Team-bandaheali&env%5BSTATUS_REPLY_MSG%5D=Hello+from+bandaheali">
+  <a href="https://app.koyeb.com/deploy?name=ALi JuTT-mini&type=git&repository=iTx-Sarkar%2FSMD-MINI&branch=main&builder=dockerfile&instance_type=free&regions=was&instances_min=0&autoscaling_sleep_idle_delay=3900&env%5BBOT_NAME%5D=SMD-MiNi&env%5BNEWSLETTER_JID%5D=&env%5BPREFIX%5D=.&env%5BDATABASE_URL%5D=Enter Database Url&env%5BMENU_IMG%5D=https%3A%2F%2Fbandaheali-cdn.koyeb.app%2Fbandaheali%2Fteam.jpg&env%5BOWNER_NUMBER%5D=Team-bandaheali&env%5BSTATUS_REPLY_MSG%5D=Hello+from+bandaheali">
     <img src="https://img.shields.io/badge/DEPLOY%20TO-KOYEB-00A0DC?style=for-the-badge&logo=koyeb&logoColor=white">
   </a>
 </p>
