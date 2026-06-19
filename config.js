@@ -20,7 +20,7 @@ module.exports = {
     // =============================
     OWNER_NUMBER:
         process.env.OWNER_NUMBER ||
-        "923253617422",
+        "923141694193",
     
     PREFIX: process.env.PREFIX || ".",
 
@@ -29,19 +29,19 @@ module.exports = {
     // =============================
     BOT_NAME:
         process.env.BOT_NAME ||
-        "SMD-MINI",
+        "ALi-Jutt",
 
     OWNER_NAME:
         process.env.OWNER_NAME ||
-        "TEAM-BANDAHEALI",
+        "TEAM-Admin ALi JuTT",
 
     CAPTION:
         process.env.CAPTION ||
-        "POWERED BY TEAM-BANDAHEALI",
+        "POWERED BY TEAM-Admin ALi JuTT",
 
     STATUS_MSG:
         process.env.STATUS_MSG ||
-        "Hello From Team-Bandaheali",
+        "Hello From Team-Admin ALi JuTT",
 
     NEWSLETTER_JID:
         process.env.NEWSLETTER_JID ||
@@ -49,7 +49,7 @@ module.exports = {
 
     MENU_IMG:
         process.env.MENU_IMG ||
-        "https://bandaheali-cdn.koyeb.app/bandaheali/smd.jpg",
+        "https://files.catbox.moe/r698j3.jpg",
 
     // =============================
     // SITE URL FOR PAIR CMD
